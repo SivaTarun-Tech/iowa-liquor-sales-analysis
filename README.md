@@ -11,6 +11,7 @@ SQL analysis of real public data using Google BigQuery.
 - January–April 2026 sales were $126.4M, down 3.9% on the same months of 2025.
 - Litres sold fell 5.4%, while the average price per litre rose 1.6%.
 - Canadian whiskies fell by $1.53M (10.2%), about 30% of the net decline.
+- ![Biggest category sales drops, January to April 2026 vs 2025](category_drop.png)
 
 ## Suggested next steps for the business
 - Check which Canadian whisky products and stores drove the drop.
